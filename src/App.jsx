@@ -14,6 +14,13 @@ const products = [
     icon: '◈',
     description: 'Your intelligent personal AI assistant.',
     features: ['AI-powered assistance', 'Smart interactions', 'Lifetime purchase']
+  },
+  {
+    name: 'DarkHack V9',
+    price: '₹99',
+    icon: '⚡',
+    description: 'DarkHack V9 Android Application.',
+    features: ['Android application', 'Digital product', 'APK download']
   }
 ]
 
@@ -42,8 +49,10 @@ function App() {
                   <li key={feature}>{feature}</li>
                 ))}
               </ul>
-              <a href="https://t.me/Its_jarvisstore">
-                Buy Now ↗
+              <a href={product.name === 'DarkHack V9'
+                ? 'upi://pay?pa=anshmauryaak204@okhdfcbank&pn=Ansh%20Maurya&am=99&cu=INR&tn=DarkHack%20V9'
+                : 'https://t.me/Its_jarvisstore'}>
+                {product.name === 'DarkHack V9' ? 'Pay ₹99 & Buy ↗' : 'Buy Now ↗'}
               </a>
             </article>
           ))}
