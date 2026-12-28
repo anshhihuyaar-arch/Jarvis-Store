@@ -64,13 +64,13 @@ function App() {
             <h2>Monthly</h2>
             <h1>₹99</h1>
             <p>Monthly subscription</p>
-            <a href="https://t.me/Its_jarvisstore">Get Started ↗</a>
+            <a href="upi://pay?pa=anshmauryaak204@okhdfcbank&pn=Ansh%20Maurya&am=99&cu=INR&tn=Monthly%20Subscription">Pay ₹99 ↗</a>
           </article>
           <article>
             <h2>Yearly</h2>
             <h1>₹799</h1>
             <p>Yearly subscription</p>
-            <a href="https://t.me/Its_jarvisstore">Get Started ↗</a>
+            <a href="upi://pay?pa=anshmauryaak204@okhdfcbank&pn=Ansh%20Maurya&am=799&cu=INR&tn=Yearly%20Subscription">Pay ₹799 ↗</a>
           </article>
         </section>
 
