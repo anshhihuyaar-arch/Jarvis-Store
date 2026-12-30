@@ -127,8 +127,8 @@ function App() {
                   ))}
                 </div>
 
-                <details className="product-details">
-                  <summary>EXPLORE FULL DETAILS <span>＋</span></summary>
+                <details className="product-details" open>
+                  <summary>FULL PRODUCT DETAILS <span>＋</span></summary>
                   <div className="details-content">
                     <h4>About this application</h4>
                     <p>{product.description}</p>
